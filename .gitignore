@@ -1,0 +1,8 @@
+/target
+.envrc
+
+part-one.txt
+part-two.txt
+
+!/day-template/part-one.txt
+!/day-template/part-two.txt
