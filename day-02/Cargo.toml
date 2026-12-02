@@ -1,0 +1,30 @@
+[package]
+name = "day-02"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow = { workspace = true }
+clap = { workspace = true }
+env_logger = { workspace = true }
+indicatif = { workspace = true }
+indoc = { workspace = true }
+itertools = { workspace = true }
+log = { workspace = true }
+nom = { workspace = true }
+rayon = { workspace = true }
+
+utils = { workspace = true }
+
+[dev-dependencies]
+rstest = { workspace = true }
+divan = { workspace = true }
+
+[[bench]]
+name = "day-02-bench"
+harness = false
+path = "./benches/benchmark.rs"

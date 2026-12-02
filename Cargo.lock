@@ -194,6 +194,24 @@ dependencies = [
 ]
 
 [[package]]
+name = "day-02"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "divan",
+ "env_logger",
+ "indicatif",
+ "indoc",
+ "itertools",
+ "log",
+ "nom",
+ "rayon",
+ "rstest",
+ "utils",
+]
+
+[[package]]
 name = "divan"
 version = "0.1.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
